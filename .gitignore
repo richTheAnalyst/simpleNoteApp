@@ -5,6 +5,9 @@ frontend/node_modules/
 # Environment variables
 backend/.env
 frontend/.env
+# environment variables
+.env
+
 
 # Logs
 *.log
